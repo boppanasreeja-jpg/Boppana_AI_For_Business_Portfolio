@@ -16,6 +16,7 @@ Model Tuning & Optimization: Conducted systematic grid and randomized searches, 
 Performance Metrics & Validation: Applied k-fold cross-validation and evaluated algorithms using metrics such as Root Mean Squared Error (RMSE).<br>
 Data Visualization: Generated geospatial overlays, scatter plots, and cluster center figures to communicate complex data relationships.<br>
 Deep Learning & NLP Execution: Built multi-layer neural network architectures using Keras and implemented text preprocessing workflows for NLP tasks.<br>
+
 How These Projects Prepare Me for Real-World ML Tasks<br>
 These projects reflect real-world machine learning challenges by emphasizing systematic experimentation, metric-driven evaluation, and computational efficiency. Handling the end-to-end pipeline—from initial exploratory data analysis to hyperparameter optimization—mirrors industrial data science practice where clean, reproducible workflows are essential. Balancing trade-offs between model accuracy (RMSE) and training duration prepares me to build production-grade solutions that meet operational performance constraints. Furthermore, combining these machine learning methodologies with scalable data engineering infrastructure—such as AWS Glue, PySpark, and automated ETL pipelines—enables seamless deployment of trained ML models into enterprise environments.<br>
 
